@@ -3,7 +3,9 @@ name: Renovate
 
 concurrency:
     group: ${{ github.workflow }}
+    # Keep runs serialized without replacing older pending runs.
     cancel-in-progress: false
+    queue: max
 
 on:
     push:

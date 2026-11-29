@@ -1,3 +1,3 @@
-FROM wordpress:7.1.5-apache@sha256:9b46af6a41fd0dcb2e5cf85033a6350d05010356847ede1cfcac5cf94292eb26
+FROM wordpress:7.1.5-apache@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5
 
 RUN docker-php-ext-install calendar

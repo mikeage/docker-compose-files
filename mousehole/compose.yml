@@ -1,7 +1,7 @@
 ---
 services:
     mousehole:
-        image: tmmrtn/mousehole:latest@sha256:2fc02b12362581e60bfd6adba788bda9eda93f8f31ed089581eeabcee4518b0d
+        image: tmmrtn/mousehole:latest@sha256:d0f25e13d63b4fff3319c0ed53f9d5390b4f7d0a693356bee385dfb377b6709d
         environment:
             TZ: Asia/Jerusalem
             MOUSEHOLE_AUTH_PASSWORD: ${PASSWORD}

@@ -1,7 +1,7 @@
 ---
 services:
     piwigo:
-        image: lscr.io/linuxserver/piwigo:16.5.0@sha256:33d175f842f5553181498ab4798843d02dc82dee7fd30cdb7fe40ad5dd78640c
+        image: lscr.io/linuxserver/piwigo:16.5.0@sha256:b23945e932996b4afb7531599303f66e3a10bd8312fee00402347070409d0c34
         healthcheck:
             test: [CMD-SHELL, "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/80; printf \"GET / HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n\"\
                       \ >&3; grep -Eq \"HTTP/1\\\\.[01] (200|301|302)\" <&3'"]

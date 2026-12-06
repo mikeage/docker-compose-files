@@ -66,8 +66,7 @@ services:
             - /run:exec,size=64M
             - /var/log
     ultrafeeder:
-        image: 
-            ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1001@sha256:180a86e59300dc69071cb19a9ab3a07a9979966e68121021a3fe50310a755cee
+        image: ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1001@sha256:180a86e59300dc69071cb19a9ab3a07a9979966e68121021a3fe50310a755cee
     # Note - if you want to enable telegraf for use with InfluxDB/Prometheus and Grafana,
     # use the following image instead:
     # image: ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:telegraf

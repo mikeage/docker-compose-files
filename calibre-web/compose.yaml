@@ -21,7 +21,7 @@ services:
             - 8084:8083
         restart: unless-stopped
     calibre:
-        image: lscr.io/linuxserver/calibre:9.19.0@sha256:074faf69f7ae1d54025249e4f2234d9c81d249e2adedcd77537de5ee361515e5
+        image: lscr.io/linuxserver/calibre:9.20.0@sha256:23fce5825b400333d106b72b460c93a378658ba81eb7bddf958b97a45b3a6345
         healthcheck:
             test: [CMD-SHELL, "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/8080; printf \"GET / HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\\
                       n\" >&3; grep -Eq \"HTTP/1\\\\.[01] (200|301|302)\" <&3'"]

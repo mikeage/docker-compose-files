@@ -15,7 +15,7 @@ services:
             retries: 5
 
     dasharr:
-        image: ghcr.io/arcadia-solutions/dasharr:latest@sha256:8e1e3ad06d5b71aaa657b12eeb36fa8fd19c7f8d678e4b94d3400d0f7cf9a12d
+        image: ghcr.io/arcadia-solutions/dasharr:latest@sha256:4fcf024a6bcb8d56580bbb4fd559d12f0bd9911060da5666838aeef59450e714
         restart: unless-stopped
         healthcheck:
             test: [CMD-SHELL, curl --fail --silent --show-error http://127.0.0.1/swagger-json/openapi.json > /dev/null]

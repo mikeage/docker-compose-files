@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:python3.12-alpine@sha256:132220398959c983376f5f4190d7939565c5ef97b2df05561aeeb58fe2211549
+FROM ghcr.io/astral-sh/uv:python3.12-alpine@sha256:4f6efb9642bf208b1f89909abc2c2674549dd49d2b3070c8b10a3f92a5c315ae
 
 WORKDIR /app
 COPY metrics_exporter.py /app/metrics_exporter.py

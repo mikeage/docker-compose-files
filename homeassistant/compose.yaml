@@ -19,6 +19,7 @@ services:
         volumes:
             - /opt/homeassistant.new/config:/config
             - /etc/localtime:/etc/localtime:ro
+            - /opt/homeassistant.new/media:/media
         restart: unless-stopped
         privileged: true
         network_mode: host

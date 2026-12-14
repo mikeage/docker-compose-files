@@ -1,7 +1,7 @@
 ---
 services:
     autoheal:
-        image: willfarrell/autoheal:latest@sha256:fbfb91b1238916f5cce07968ff400a1c17ef377081194b0d0c15c6c86b751272
+        image: willfarrell/autoheal:latest@sha256:a8902e0712559c42ec5babadee0f82b9b7e235d8e4b060bf8f4aaaa0bf5dea32
         network_mode: none
         environment:
             - AUTOHEAL_CONTAINER_LABEL=all

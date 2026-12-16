@@ -47,7 +47,7 @@ services:
         post_start:
             - command: chmod g+w /var/www/FreshRSS/p/api
     mariadb:
-        image: mariadb:12@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
+        image: mariadb:12@sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021
         restart: unless-stopped
         healthcheck:
             test: [CMD-SHELL, mariadb-admin ping -h 127.0.0.1 -u"$$MYSQL_USER" -p"$$MYSQL_PASSWORD" --silent]

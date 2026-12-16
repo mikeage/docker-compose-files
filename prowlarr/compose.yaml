@@ -1,7 +1,7 @@
 ---
 services:
     prowlarr:
-        image: lscr.io/linuxserver/prowlarr:develop@sha256:f2287d383f65abea31065e14db611b0313e1a13eeaeae9f8191f016f137b8af3
+        image: lscr.io/linuxserver/prowlarr:develop@sha256:05639b894bc17e270df15fbce5b70a4502ccf4afd72e0c000c72dbb57ae35c40
         healthcheck:
             test: [CMD-SHELL, "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/9696; printf \"GET / HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\\
                       n\" >&3; grep -Eq \"HTTP/1\\\\.[01] (200|301|302)\" <&3'"]

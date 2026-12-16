@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:python3.15-trixie-slim@sha256:13f26d88c3acd9b155db42e52d4d6e5620d94f5f6617dee5461dfdf550fb4df6
+FROM ghcr.io/astral-sh/uv:python3.15-trixie-slim@sha256:4f424aa472a53edd3904f241d80f108c1050e63e2042f85e271e03f97be6e682
 
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1

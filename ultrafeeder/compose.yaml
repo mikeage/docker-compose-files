@@ -1,7 +1,7 @@
 ---
 services:
     radar1090:
-        image: ghcr.io/sdr-enthusiasts/docker-radar1090:latest-build-337@sha256:52635122c53c8839b9d6653fa1bf25da933fc62de5df9bb043207cc3e1280730
+        image: ghcr.io/sdr-enthusiasts/docker-radar1090:latest-build-340@sha256:74088552a75be0f4947773f343be51d6725a64d1fde01f549cde01a6bdb543ca
         hostname: radar1090
         restart: unless-stopped
         environment:

@@ -14,7 +14,7 @@ services:
             - /tmp:size=128M
             - /var/log:size=32M
     opensky:
-        image: ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-861@sha256:0314cd4d73d394ae9d54335b77a753fc088cb33dc01c3de529bdfb64c2288523
+        image: ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-864@sha256:836e71e646116730f00d7c48c172cb8e2939cccf47b07540534ae09ff746aba1
         tty: true
         restart: unless-stopped
         depends_on:

@@ -1,7 +1,7 @@
 ---
 services:
     psitransfer:
-        image: psitrax/psitransfer:latest@sha256:dd7bd8c324afa3a9a8be7ae0aea6d5e1868823b9c4eed3064ca05509bc36a23c
+        image: psitrax/psitransfer:latest@sha256:cdee3d1011b4b0847fe2d92419549d240072368cd11f55564b488de2f4e7ebcd
         user: 1000:1000
         healthcheck:
             test: [CMD, node, -e, 'require("http").get("http://127.0.0.1:3000", (r) => process.exit(r.statusCode < 500 ? 0 : 1)).on("error", () => process.exit(1));']

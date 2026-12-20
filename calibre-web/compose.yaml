@@ -1,7 +1,7 @@
 ---
 services:
     calibre-web:
-        image: lscr.io/linuxserver/calibre-web:0.6.28@sha256:39dd1ddce2d6f680abeaa5377c734fb0c13b3632778eeca4a37e94806c5d8f3a
+        image: lscr.io/linuxserver/calibre-web:0.6.28@sha256:280408b88e21b7ea835ab8b2840ac042fe82b22dfa06623439dafe1c88ead430
         healthcheck:
             test: [CMD-SHELL, "bash -ec 'exec 3<>/dev/tcp/127.0.0.1/8083; printf \"GET / HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\\
                       n\" >&3; grep -Eq \"HTTP/1\\\\.[01] (200|301|302)\" <&3'"]

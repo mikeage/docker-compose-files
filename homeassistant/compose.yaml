@@ -20,6 +20,7 @@ services:
             - /opt/homeassistant.new/config:/config
             - /etc/localtime:/etc/localtime:ro
             - /opt/homeassistant.new/media:/media
+            - ./switcher-manifest.json:/usr/src/homeassistant/homeassistant/components/switcher_kis/manifest.json:ro
         restart: unless-stopped
         privileged: true
         network_mode: host

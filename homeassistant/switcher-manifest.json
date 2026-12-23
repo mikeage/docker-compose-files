@@ -11,7 +11,7 @@
   "loggers": ["aioswitcher"],
   "quality_scale": "platinum",
   "requirements": [
-  "aioswitcher@git+https://github.com/TomerFi/aioswitcher.git@refs/pull/1009/head"
-]
+	  "aioswitcher@git+https://github.com/TomerFi/aioswitcher.git@refs/pull/1009/head"
+  ],
   "single_config_entry": true
 }

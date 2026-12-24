@@ -37,7 +37,7 @@ services:
             - traefik.tcp.routers.managesieve.service=managesieve
             - traefik.tcp.services.managesieve.loadbalancer.server.port=34190
     msmtpd:
-        image: crazymax/msmtpd:1.8.34@sha256:b54b5ab07041e3bad22ff41c213e12249324fc33cd35d4ee941a139c4f542563
+        image: crazymax/msmtpd:1.8.34@sha256:3775b9a777bd64f84f0d7923cc6cb3b1fd08016c60c0bd96a7ac20100e28b85f
         restart: unless-stopped
         expose:
             - '2500'

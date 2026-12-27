@@ -12,7 +12,7 @@ services:
         volumes:
             - redis-data:/data
     rspamd:
-        image: rspamd/rspamd:4.3.4@sha256:c153d32e63c872db3541c666edc5768b95c3b9a0585264126fd45e9bf8915cf8
+        image: rspamd/rspamd:4.3.5@sha256:e860e7176acffd29966931fa01d8c11d312dd3cb48d55258f1795b1bda279e1b
         restart: unless-stopped
         healthcheck:
             test: [CMD, rspamadm, control, stat]

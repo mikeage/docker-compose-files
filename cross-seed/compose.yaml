@@ -1,7 +1,7 @@
 ---
 services:
     sonarr:
-        image: ghcr.io/cross-seed/cross-seed:6.13.10@sha256:9485158e070d710118140c5b043b2e9f1217b6e97d5b6455febcef912d54a967
+        image: ghcr.io/cross-seed/cross-seed:6.13.11@sha256:d09a4e032a667e2f9d25042dff03c360a6a3b29da7d47c2d94167781e13b670a
         healthcheck:
             test: [CMD, curl, -fsS, http://127.0.0.1:2468/api/ping]
             start_period: 20s
@@ -22,7 +22,7 @@ services:
             - traefik.enable=true
             - traefik.http.routers.cross-seed-sonarr.rule=Host(`cross-seed-sonarr.internal.mikeage.net`)
     radarr:
-        image: ghcr.io/cross-seed/cross-seed:6.13.10@sha256:9485158e070d710118140c5b043b2e9f1217b6e97d5b6455febcef912d54a967
+        image: ghcr.io/cross-seed/cross-seed:6.13.11@sha256:d09a4e032a667e2f9d25042dff03c360a6a3b29da7d47c2d94167781e13b670a
         healthcheck:
             test: [CMD, curl, -fsS, http://127.0.0.1:2468/api/ping]
             start_period: 20s

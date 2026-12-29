@@ -12,6 +12,7 @@ services:
         user: 1000:1000
         environment:
             - TZ=Asia/Jerusalem
+            - AUTOBRR__DATABASE_MAX_BACKUPS=2
         volumes:
             - /opt/autobrr/config:/config
         ports:

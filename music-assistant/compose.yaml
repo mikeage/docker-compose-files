@@ -1,0 +1,19 @@
+---
+services:
+    music-assistant:
+        image: ghcr.io/music-assistant/server:2.11.3@sha256:76c2bbd2aad8557a600a68861ab917f5cbe181daf041500a77a3e6481628744c
+        restart: unless-stopped
+        # Host networking allows discovery of players on the LAN.
+        network_mode: host
+        environment:
+            TZ: Asia/Jerusalem
+        volumes:
+            - /opt/music-assistant/data:/data
+            - music:/music:ro
+volumes:
+    music:
+        driver: local
+        driver_opts:
+            type: nfs
+            o: addr=openmediavault.lan,nfsvers=4.2,ro,soft,timeo=600,retrans=2,rsize=1048576,wsize=1048576
+            device: :/storage/media/Music

@@ -25,6 +25,10 @@ name: karakeep
 reference: refs/heads/main
 working_dir: karakeep
 ---
+name: music-assistant
+reference: refs/heads/main
+working_dir: music-assistant
+---
 name: nextcloud
 reference: refs/heads/main
 working_dir: nextcloud

@@ -19,6 +19,8 @@ services:
             AWS_DEFAULT_REGION: us-east-1
             SKILL_HOSTNAME: musicassistant-alexa.mikeage.net
             MA_HOSTNAME: musicassistant-stream.mikeage.net
+            # Show track details and cover art on Echo Show devices.
+            ENABLE_APL: 'true'
             APP_USERNAME: musicassistant
             APP_PASSWORD: ${ALEXA_SKILL_PASSWORD:?Missing Alexa skill password}
             # Accept requests only for our Music Assistant skill.

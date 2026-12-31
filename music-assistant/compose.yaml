@@ -21,8 +21,8 @@ services:
             MA_HOSTNAME: musicassistant-stream.mikeage.net
             APP_USERNAME: musicassistant
             APP_PASSWORD: ${ALEXA_SKILL_PASSWORD:?Missing Alexa skill password}
-            # Set after Amazon creates the skill to restrict requests to its ID.
-            SKILL_ID: ${ALEXA_SKILL_ID:-}
+            # Accept requests only for our Music Assistant skill.
+            SKILL_ID: amzn1.ask.skill.d09d5885-6f32-462d-8815-1a0659d5deeb
         ports:
             - 5056:5000
         volumes:

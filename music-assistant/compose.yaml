@@ -10,6 +10,23 @@ services:
         volumes:
             - /opt/music-assistant/data:/data
             - music:/music:ro
+    alexa-skill:
+        image: ghcr.io/alams154/music-assistant-skill:latest@sha256:b1ef33ad0b05b7e0a315535e8141177898be4b6a0401decf43dedf424f0d90f1
+        restart: unless-stopped
+        environment:
+            TZ: Asia/Jerusalem
+            LOCALE: en-US
+            AWS_DEFAULT_REGION: us-east-1
+            SKILL_HOSTNAME: musicassistant-alexa.mikeage.net
+            MA_HOSTNAME: musicassistant-stream.mikeage.net
+            APP_USERNAME: musicassistant
+            APP_PASSWORD: ${ALEXA_SKILL_PASSWORD:?Missing Alexa skill password}
+            # Set after Amazon creates the skill to restrict requests to its ID.
+            SKILL_ID: ${ALEXA_SKILL_ID:-}
+        ports:
+            - 5056:5000
+        volumes:
+            - /opt/music-assistant/ask_data:/root/.ask
 volumes:
     music:
         driver: local

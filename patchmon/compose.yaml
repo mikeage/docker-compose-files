@@ -82,7 +82,7 @@ services:
     #     max-file: "3"
 
     guacd:
-        image: guacamole/guacd:latest@sha256:395d4f7be7c4b350b60d15a6d256f999220a0c2b9755805c967787ce0880d148
+        image: guacamole/guacd:latest@sha256:75a887aef61ffcbe2e92b091829f2097b5fb8d88d4dbf68a3e17089fd62c7766
         restart: unless-stopped
         read_only: true
         tmpfs:
